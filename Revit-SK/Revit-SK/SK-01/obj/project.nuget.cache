@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "RNL7E9jfd0A=",
+  "success": true,
+  "projectFilePath": "D:\\TV\\ТВиМы\\RevitC#\\CS_VSC_Git\\Revit-SK\\Revit-SK\\SK-01\\SK-01.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\97863\\.nuget\\packages\\jetbrains.annotations\\2025.2.4\\jetbrains.annotations.2025.2.4.nupkg.sha512",
+    "C:\\Users\\97863\\.nuget\\packages\\nice3point.revit.api.revitapi\\2022.1.80\\nice3point.revit.api.revitapi.2022.1.80.nupkg.sha512",
+    "C:\\Users\\97863\\.nuget\\packages\\nice3point.revit.api.revitapiui\\2022.1.80\\nice3point.revit.api.revitapiui.2022.1.80.nupkg.sha512",
+    "C:\\Users\\97863\\.nuget\\packages\\nice3point.revit.extensions\\2022.4.1\\nice3point.revit.extensions.2022.4.1.nupkg.sha512",
+    "C:\\Users\\97863\\.nuget\\packages\\nice3point.revit.toolkit\\2022.3.0\\nice3point.revit.toolkit.2022.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

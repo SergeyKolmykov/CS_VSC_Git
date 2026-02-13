@@ -1,0 +1,14 @@
+﻿<RevitAddIns>
+    <AddIn Type="Application">
+        <Name>SK-01</Name>
+        <Assembly>SK-01\SK-01.dll</Assembly>
+        <AddInId>D6C24D2B-7516-427C-AAD6-93AB368BB796</AddInId>
+        <FullClassName>SK_01.Application</FullClassName>
+        <VendorId>Development</VendorId>
+        <VendorDescription></VendorDescription>
+    </AddIn>
+    <ManifestSettings>
+        <UseRevitContext>False</UseRevitContext>
+        <ContextName>SK-01</ContextName>
+    </ManifestSettings>
+</RevitAddIns>
