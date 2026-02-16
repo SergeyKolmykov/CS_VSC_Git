@@ -15,7 +15,7 @@
           }
         }
       },
-      "Nice3point.Revit.Api.RevitAPI/2022.1.80": {
+      "Nice3point.Revit.Api.RevitAPI/2024.3.30": {
         "type": "package",
         "compile": {
           "ref/net48/RevitAPI.dll": {
@@ -23,7 +23,7 @@
           }
         }
       },
-      "Nice3point.Revit.Api.RevitAPIUI/2022.1.80": {
+      "Nice3point.Revit.Api.RevitAPIUI/2024.3.30": {
         "type": "package",
         "compile": {
           "ref/net48/RevitAPIUI.dll": {
@@ -31,7 +31,7 @@
           }
         }
       },
-      "Nice3point.Revit.Extensions/2022.4.1": {
+      "Nice3point.Revit.Extensions/2024.2.1": {
         "type": "package",
         "dependencies": {
           "JetBrains.Annotations": "2024.3.0"
@@ -47,7 +47,7 @@
           }
         }
       },
-      "Nice3point.Revit.Toolkit/2022.3.0": {
+      "Nice3point.Revit.Toolkit/2024.2.0": {
         "type": "package",
         "compile": {
           "lib/net48/Nice3point.Revit.Toolkit.dll": {
@@ -86,42 +86,42 @@
         "readme.md"
       ]
     },
-    "Nice3point.Revit.Api.RevitAPI/2022.1.80": {
-      "sha512": "TLKIH4Js6XYvrMI4lFHgfTiWZXJnkm4vxGkXJGmHA1Fc58K/aevZBjClZ63LrwW7UpSeQyuwG7VuvwiZuDxKGA==",
+    "Nice3point.Revit.Api.RevitAPI/2024.3.30": {
+      "sha512": "0flBaOc1JVkey1eJ9yN39rnQRvyiyBItZcbtyujyuojTJhJ9Pyapao9B3Rx8BJ9Yz8EeNmYpCr+9/whctqvuMg==",
       "type": "package",
-      "path": "nice3point.revit.api.revitapi/2022.1.80",
+      "path": "nice3point.revit.api.revitapi/2024.3.30",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "License.md",
         "Readme.md",
         "images/PackageIcon.png",
-        "nice3point.revit.api.revitapi.2022.1.80.nupkg.sha512",
+        "nice3point.revit.api.revitapi.2024.3.30.nupkg.sha512",
         "nice3point.revit.api.revitapi.nuspec",
         "ref/net48/RevitAPI.dll",
         "ref/net48/RevitAPI.xml"
       ]
     },
-    "Nice3point.Revit.Api.RevitAPIUI/2022.1.80": {
-      "sha512": "gVWhf9hQior7gKxtMjMlr1B49/30zeoifPNrWL0k3oF/wyDC81+XCTLKhgQzM72wWAgNbCeNOG0JW8GPpVv0wA==",
+    "Nice3point.Revit.Api.RevitAPIUI/2024.3.30": {
+      "sha512": "XrOjrR82M7ktGPjunaBUProQoA3IgQmwBLLKDA5SawmRf9+I1RUtYvo8lyZqmau1WFbmxtxqN0iJt2FWT/xXog==",
       "type": "package",
-      "path": "nice3point.revit.api.revitapiui/2022.1.80",
+      "path": "nice3point.revit.api.revitapiui/2024.3.30",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "License.md",
         "Readme.md",
         "images/PackageIcon.png",
-        "nice3point.revit.api.revitapiui.2022.1.80.nupkg.sha512",
+        "nice3point.revit.api.revitapiui.2024.3.30.nupkg.sha512",
         "nice3point.revit.api.revitapiui.nuspec",
         "ref/net48/RevitAPIUI.dll",
         "ref/net48/RevitAPIUI.xml"
       ]
     },
-    "Nice3point.Revit.Extensions/2022.4.1": {
-      "sha512": "6nhnShuTI/eBfMf1uD188YJbNP9H+u7uukSCUyYwtmkgIEzrQphs47U4Ot2P9fpEpoQer3RwLGU80wy+IrF4rg==",
+    "Nice3point.Revit.Extensions/2024.2.1": {
+      "sha512": "frDPEGq2vikIsHxp42OiKLJOm/YmYWd/AtHP6xRmAZCQilfGc5bbnKBokxNXvvr1a0yKCV2/4VoVomkROu/NtA==",
       "type": "package",
-      "path": "nice3point.revit.extensions/2022.4.1",
+      "path": "nice3point.revit.extensions/2024.2.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -130,14 +130,14 @@
         "images/PackageIcon.png",
         "lib/net48/Nice3point.Revit.Extensions.dll",
         "lib/net48/Nice3point.Revit.Extensions.xml",
-        "nice3point.revit.extensions.2022.4.1.nupkg.sha512",
+        "nice3point.revit.extensions.2024.2.1.nupkg.sha512",
         "nice3point.revit.extensions.nuspec"
       ]
     },
-    "Nice3point.Revit.Toolkit/2022.3.0": {
-      "sha512": "3bpT6ydpLvTCoWc0FtFrl08Uc981q8A/GIh2BKECLwKLbCJTGUpEBI2oqJN5wCtJDivK4qtOnCaZ7rX3bZYEAw==",
+    "Nice3point.Revit.Toolkit/2024.2.0": {
+      "sha512": "A54JYZSNLwaAl5OEOLGBwczNHSJbp0o4n9SnOH3XTYYPdwnZWu0HvGNZg4LWi78QofYGGUW6WnQagPU4Atq//w==",
       "type": "package",
-      "path": "nice3point.revit.toolkit/2022.3.0",
+      "path": "nice3point.revit.toolkit/2024.2.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -146,7 +146,7 @@
         "images/PackageIcon.png",
         "lib/net48/Nice3point.Revit.Toolkit.dll",
         "lib/net48/Nice3point.Revit.Toolkit.xml",
-        "nice3point.revit.toolkit.2022.3.0.nupkg.sha512",
+        "nice3point.revit.toolkit.2024.2.0.nupkg.sha512",
         "nice3point.revit.toolkit.nuspec"
       ]
     }
@@ -154,10 +154,10 @@
   "projectFileDependencyGroups": {
     ".NETFramework,Version=v4.8": [
       "JetBrains.Annotations >= 2025.2.4",
-      "Nice3point.Revit.Api.RevitAPI >= 2022.*",
-      "Nice3point.Revit.Api.RevitAPIUI >= 2022.*",
-      "Nice3point.Revit.Extensions >= 2022.*",
-      "Nice3point.Revit.Toolkit >= 2022.*"
+      "Nice3point.Revit.Api.RevitAPI >= 2024.*",
+      "Nice3point.Revit.Api.RevitAPIUI >= 2024.*",
+      "Nice3point.Revit.Extensions >= 2024.*",
+      "Nice3point.Revit.Toolkit >= 2024.*"
     ]
   },
   "packageFolders": {
@@ -218,19 +218,19 @@
           },
           "Nice3point.Revit.Api.RevitAPI": {
             "target": "Package",
-            "version": "[2022.*, )"
+            "version": "[2024.*, )"
           },
           "Nice3point.Revit.Api.RevitAPIUI": {
             "target": "Package",
-            "version": "[2022.*, )"
+            "version": "[2024.*, )"
           },
           "Nice3point.Revit.Extensions": {
             "target": "Package",
-            "version": "[2022.*, )"
+            "version": "[2024.*, )"
           },
           "Nice3point.Revit.Toolkit": {
             "target": "Package",
-            "version": "[2022.*, )"
+            "version": "[2024.*, )"
           }
         },
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
